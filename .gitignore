@@ -1,0 +1,12 @@
+/produtor_consumidor
+/jantar_filosofos
+*.o
+*.out
+*.exe
+*.log
+*.swp
+*~
+core
+core.*
+.DS_Store
+Thumbs.db
